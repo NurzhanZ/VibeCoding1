@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - claude/github-site-deploy-plc0v9
+      - claude/deploy-website-prd-github-s3oniw
   workflow_dispatch:
 
 permissions:
